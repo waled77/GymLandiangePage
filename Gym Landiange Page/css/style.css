@@ -1,0 +1,407 @@
+/* Settings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-color:#d8fb01;
+}
+
+body {
+  font-family: sans-serif;
+  position: relative;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.main-title {
+  text-transform: uppercase;
+  position: relative;
+  margin-bottom: 80px;
+  display: block;
+  margin-left: 100px;
+  color: #fff;
+}
+
+
+.main-title::before {
+  content: '';
+  position: absolute;
+  top: 50px;
+  left: 0;
+  width: 70px;
+  height: 1px;
+  background-color: var(--main-color);
+}
+
+.main-title span {
+  color: var(--main-color);
+}
+
+/* Settings */
+/* Start Navbar */
+
+.navbar {
+  background-color: #252525;
+  min-height: 100vh;
+  width: 150px;
+  position: absolute;
+  right: 0;
+  text-align: center;
+}
+
+.navbar .list-links {
+  display: none;
+}
+
+.navbar .menu-icon img {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.navbar .menu-icon img {
+  height: 26px;
+  filter: invert(1);
+}
+
+.navbar .social-icons {
+  margin-top: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.navbar .social-icons a {
+  margin-bottom: 20px;
+}
+
+.navbar .social-icons::before {
+  content: '';
+  position: absolute;
+  bottom: 90px;
+  width: 70px;
+  height: 1px;
+  background-color: #fff;
+  transform: rotate(-270deg);
+}
+
+.navbar .social-icons img {
+  width: 15px;
+  filter: invert(1);
+}
+
+.navbar a.search-icon {
+  margin-top: 80px;
+}
+
+/* End Navbar */
+/* Start Home */
+
+.home {
+  background-image: linear-gradient(rgb(33, 33, 33),rgb(9, 9, 9));
+  padding-top: 100px;
+  padding-bottom: 100px;
+  color: #fff;
+}
+
+.home h1 {
+  font-size: 30px;
+  margin-top: 80px;
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+
+.home h1 span {
+  color: var(--main-color);
+}
+
+.home .btn {
+  width: 120px;
+  height: 40px;
+  background: none;
+  color: #d8fb01;
+  cursor: pointer;
+  transition: .3s ease-in;
+}
+
+.home .btn:nth-child(1) {
+  background-color: var(--main-color);
+  color: #222;
+  border: 0;
+}
+
+.home .btn:nth-child(1):hover {
+  background: none;
+  border: 1px solid var(--main-color);
+  color: var(--main-color);
+}
+
+.home .btn:nth-child(2) {
+  border: 1px solid var(--main-color);
+  margin-left: 20px;
+}
+
+.home .btn:nth-child(2):hover {
+  background-color: var(--main-color);
+  color: #222;
+}
+
+/* End Home */
+/* Start Calc */
+
+.calc {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-color:#000;
+  color: #fff;
+}
+
+.calc h3  {
+  font-size: 30px;
+  text-transform: uppercase;
+  font-weight: normal;
+  margin-bottom: 50px;
+}
+
+.calc h3 span {
+  color: #d8fb01;
+}
+
+.calc input {
+  width: 230px;
+  height: 38px;
+  background: none;
+  border: 1px solid var(--main-color);
+  padding-left: 20px;
+  color: #fff;
+  gap: 20px;
+}
+
+.calc input:nth-child(2) {
+  margin-left: 20px;
+}
+
+@media (max-width:767px) {
+  .calc input:nth-child(2) {
+    margin-left: 0;
+  }
+}
+
+.calc button {
+  margin-top: 20px;
+  width: 200px;
+  height: 40px;
+  background-color: var(--main-color);
+  border: 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* End Calc */
+/* Start Services */
+
+.services {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-color: #000;
+  color: #fff;
+}
+
+.services .container {
+  display: flex;
+  gap: 30px;
+}
+
+@media (max-width:767px) {
+  .services .container {
+    flex-wrap: wrap;
+  }
+}
+
+.services .serv {
+  color: #fff;
+}
+
+.services .serv img {
+  width: 40px;
+  filter: invert(1);
+  margin-bottom: 30px;
+}
+
+.services .serv h3 {
+  margin-bottom: 20px;
+}
+
+.services .serv h3 span {
+  color: var(--main-color);
+}
+
+.services .serv p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* End Services */
+/* Start Plans */
+
+.plans {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-color: #000;
+  color: #fff;
+}
+
+.plans .container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.plans .plan {
+  border: 1px solid var(--main-color);
+  padding: 0 80px;
+  text-align: center;
+}
+
+.plans .plan h2 {
+  font-size: 30px;
+  color: var(--main-color);
+  margin: 50px 0;
+}
+
+.plans .plan span {
+  margin-bottom: 30px;
+  display: block;
+}
+
+.plans .plan ul li {
+  margin-bottom: 20px;
+}
+
+.plans .plan ul li:last-child {
+  margin-bottom: 50px;
+}
+
+.plans .plan a {
+  width: 150px;
+  height: 40px;
+  background-color: var(--main-color);
+  color: #222;
+  display: block;
+  margin: 20px auto;
+  line-height: 40px;
+  transition: .3s ease-in;
+}
+
+.plans .plan a:hover {
+  background:none;
+  border: 1px solid var(--main-color);
+  color: var(--main-color);
+}
+
+/* End Plans */
+/* Start Our Trainer */
+
+.our-trainers {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-color: #000;
+}
+
+.our-trainers .container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.our-trainers .trainer {
+  padding: 20px;
+  background-color: rgb(39, 39, 39);
+  text-align: center;
+}
+
+.our-trainers .trainer h3 {
+  margin-top: 20px;
+  color: var(--main-color);
+}
+
+.our-trainers .trainer img {
+  width: 250px;
+  height: 250px;
+}
+
+/* End Our Trainer */
+/* Start Contact */
+
+.contact {
+  background-color: #000;
+  color: #fff;
+}
+
+.contact h3 {
+  text-align: center;
+  color: #4f4f4f;
+  margin-bottom: 60px;
+}
+
+.contact h3 span {
+  text-transform: uppercase;
+  color: var(--main-color);
+}
+
+.contact .social-icons {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.contact .social-icons a {
+  width: 40px;
+  height: 35px;
+  border: 1px solid var(--main-color);
+  margin: 0 10px;
+  line-height: 40px;
+  display: block;
+  text-align: center;
+}
+
+.contact .social-icons a img{
+  filter: invert(1);
+  width: 20px;
+}
+
+.contact .call {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.contact .call a {
+  color: var(--main-color);
+}
+
+.contact .copyright {
+  padding: 10px 0;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* End Contact */
